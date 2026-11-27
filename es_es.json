@@ -1,0 +1,6 @@
+{
+  "category.headswap": "HeadSwap",
+  "key.headswap.toggle_hide": "Alternar ocultar todas las cabezas",
+  "key.headswap.toggle_hide_self": "Alternar ocultar mi cabeza",
+  "key.headswap.toggle_self": "Alternar Reset Head (mi jugador)"
+}
